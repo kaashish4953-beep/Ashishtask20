@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Laundry Service</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+<h2>🧺 Laundry</h2>
+</div>
+
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li>
+<a href="#services">
+Services
+</a>
+</li>
+
+
+<li>
+<a href="https://en.wikipedia.org/wiki/Laundry" target="_blank">
+About
+</a>
+</li>
+
+
+<li>
+<a href="#contact">
+Contact
+</a>
+</li>
+
+</ul>
+
+
+<div class="username">
+Ashish Kumar
+</div>
+
+
+</nav>
+
+
+
+
+
+<!-- Hero Section -->
+
+
+<section class="hero">
+
+
+<div class="hero-left">
+
+
+<h1>
+Best Laundry Service
+</h1>
+
+
+<p>
+Fast, affordable and quality laundry service
+for your daily needs.
+</p>
+
+
+
+<button id="bookServiceBtn">
+
+Book a Service Today
+
+</button>
+
+
+</div>
+
+
+
+<div class="hero-right">
+
+
+<img src="https://i.pinimg.com/736x/e4/b1/ae/e4b1ae6126d895d00b238ad673d02019.jpg">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- Overview -->
+
+
+<section class="overview">
+
+
+<div class="box">
+
+<h2>15+</h2>
+
+<p>
+Laundry Services
+</p>
+
+</div>
+
+
+
+<div class="box">
+
+<h2>240+</h2>
+
+<p>
+Happy Customers
+</p>
+
+</div>
+
+
+
+
+<div class="box">
+
+<h2>2+</h2>
+
+<p>
+Years Experience
+</p>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Quality Section -->
+
+
+<section class="quality">
+
+
+<h2>
+Why Choose Us?
+</h2>
+
+
+
+<div class="quality-container">
+
+
+<div class="quality-card">
+
+<h3>
+Premium Services
+</h3>
+
+<p>
+High quality washing and cleaning.
+</p>
+
+</div>
+
+
+
+<div class="quality-card">
+
+<h3>
+Quick Support
+</h3>
+
+<p>
+Fast customer support anytime.
+</p>
+
+</div>
+
+
+
+<div class="quality-card">
+
+<h3>
+Timely Delivery
+</h3>
+
+<p>
+On time clothes delivery.
+</p>
+
+</div>
+
+
+
+<div class="quality-card">
+
+<h3>
+Affordable Prices
+</h3>
+
+<p>
+Best service at low price.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- Booking Section -->
+
+
+<section class="booking" id="services">
+
+
+
+<div class="services">
+
+
+<h2>
+Our Services
+</h2>
+
+
+
+<div class="service-card">
+
+
+<h3>
+Wash & Fold
+</h3>
+
+<p>
+Price: ₹100
+</p>
+
+
+<button class="add-btn"
+data-name="Wash & Fold"
+data-price="100">
+
+Add Items
+
+</button>
+
+
+
+<button class="remove-btn"
+data-name="Wash & Fold"
+data-price="100">
+
+Remove
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<div class="service-card">
+
+
+<h3>
+Dry Cleaning
+</h3>
+
+<p>
+Price: ₹200
+</p>
+
+
+<button class="add-btn"
+data-name="Dry Cleaning"
+data-price="200">
+
+Add Items
+
+</button>
+
+
+<button class="remove-btn"
+data-name="Dry Cleaning"
+data-price="200">
+
+Remove
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="service-card">
+
+
+<h3>
+Iron Service
+</h3>
+
+<p>
+Price: ₹80
+</p>
+
+
+<button class="add-btn"
+data-name="Iron Service"
+data-price="80">
+
+Add Items
+
+</button>
+
+
+<button class="remove-btn"
+data-name="Iron Service"
+data-price="80">
+
+Remove
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+
+<h3>
+Premium Laundry
+</h3>
+
+<p>
+Price: ₹300
+</p>
+
+
+<button class="add-btn"
+data-name="Premium Laundry"
+data-price="300">
+
+Add Items
+
+</button>
+
+
+<button class="remove-btn"
+data-name="Premium Laundry"
+data-price="300">
+
+Remove
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- Cart + Booking Form -->
+
+
+<div class="cart">
+
+
+<div class="cart-box">
+
+
+<h2>
+Added Items
+</h2>
+
+
+<ul id="cartItems">
+
+<li>
+No items added
+</li>
+
+</ul>
+
+
+<h3>
+Total ₹
+<span id="total">
+0
+</span>
+
+</h3>
+
+
+</div>
+
+
+
+
+
+<div class="book-box">
+
+
+<h2>
+Book Now
+</h2>
+
+
+
+<input 
+type="text"
+id="fullname"
+placeholder="Full Name">
+
+
+
+<input
+type="email"
+id="email"
+placeholder="Email">
+
+
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number">
+
+
+
+<button id="bookNow">
+
+Book Now
+
+</button>
+
+
+
+<p id="message">
+
+</p>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Newsletter -->
+
+
+<section class="newsletter">
+
+
+<h2>
+Subscribe Newsletter
+</h2>
+
+
+
+<input 
+type="text"
+id="newsName"
+placeholder="Full Name">
+
+
+<input
+type="email"
+id="newsEmail"
+placeholder="Email">
+
+
+<button id="subscribeBtn">
+
+Subscribe
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Footer -->
+
+
+<footer id="contact">
+
+
+
+<div>
+
+<h2>
+🧺 Laundry
+</h2>
+
+<p>
+Best laundry service.
+</p>
+
+</div>
+
+
+
+
+<div>
+
+<h3>
+Important Links
+</h3>
+
+<p>
+Home
+</p>
+
+<p>
+Services
+</p>
+
+<p>
+Booking
+</p>
+
+</div>
+
+
+
+
+
+<div>
+
+<h3>
+Contact Us
+</h3>
+
+<p>
+Email: ashish@gmail.com
+</p>
+
+<p>
+Phone: 9876543210
+</p>
+
+
+</div>
+
+
+
+
+
+<div>
+
+<h3>
+Social Media
+</h3>
+
+<p>
+Facebook | Instagram | Twitter
+</p>
+
+</div>
+
+
+
+
+</footer>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+
+<script>
+
+emailjs.init("XdqGFvk4uQ1jc4Wdp");
+
+</script>
+
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>
